@@ -1,0 +1,28 @@
+# Core dependencies
+numpy
+pandas
+pytesseract
+scipy
+
+# Machine Learning
+scikit-learn
+torch
+torchvision
+torchaudio
+tensorflow
+transformers
+sentencepiece
+blobfile
+
+# Data handling & utilities
+tqdm
+requests
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+opencv-python
+
+
